@@ -1,0 +1,12 @@
+# Build output
+build/
+.gradle/
+app/build/
+*.apk
+*.aab
+
+# Local machine files
+local.properties
+.idea/
+*.iml
+.DS_Store

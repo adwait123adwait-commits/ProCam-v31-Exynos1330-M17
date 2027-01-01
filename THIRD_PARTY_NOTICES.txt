@@ -1,0 +1,1 @@
+realesr-general-x4v3.onnx: Real-ESRGAN, (c) 2021 Xintao Wang, BSD 3-Clause. https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE
